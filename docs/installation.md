@@ -6,7 +6,7 @@
 2. Then:
 
 ```bash
-git clone <this repository>
+git clone https://github.com/kajay4960-dev/dharamkot-kiln-controller-community.git
 cd dharamkot-kiln-controller-community/flutter/example_app
 flutter pub get
 flutter run -d chrome
@@ -22,7 +22,7 @@ The packages are not on pub.dev yet. Use a path or Git dependency:
 dependencies:
   kiln_modbus:
     git:
-      url: <this repository's URL>
+      url: https://github.com/kajay4960-dev/dharamkot-kiln-controller-community.git
       path: flutter/kiln_modbus
 ```
 
