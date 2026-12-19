@@ -5,7 +5,7 @@
 | Tool | Version used for this release |
 |---|---|
 | Flutter | 3.44.8 (Dart 3.12.2) |
-| PlatformIO Core | 6.1.19, platform espressif32 7.0.1 |
+| PlatformIO Core | 6.2.0 in CI (6.1.19 also used locally), platform espressif32 7.0.1 |
 | C++ compiler | any with C++17, for the host simulation test |
 
 ## Checks (same as CI)

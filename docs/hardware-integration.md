@@ -17,7 +17,8 @@ for this repository (see `SAFETY.md`).
 - Two wires, A and B, plus a shared ground. If nothing answers, swap A and B.
 - Put a 120 ohm terminator at each end of longer cables.
 - Every device on the bus needs the same baud rate, parity and stop bits.
-  Many controllers default to 9600 baud with even parity (8E1).
+  Check your controller's manual: 9600 baud is common, and both 8N1 and
+  8E1 are in use. Example 02 starts with 8N1.
 - Each device has a slave ID (1 to 247).
 
 ## Register numbers

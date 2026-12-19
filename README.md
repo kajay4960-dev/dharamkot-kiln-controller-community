@@ -1,5 +1,7 @@
 # Dharamkot Kiln Controller - Community Edition
 
+[![CI](https://github.com/kajay4960-dev/dharamkot-kiln-controller-community/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kajay4960-dev/dharamkot-kiln-controller-community/actions/workflows/ci.yml)
+
 Open-source, educational building blocks for kiln monitoring software:
 Flutter UI components, a Modbus RTU/TCP library, a simulated kiln dashboard,
 and small ESP32 examples for reading temperatures and learning PID control.
