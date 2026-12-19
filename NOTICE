@@ -1,0 +1,25 @@
+Dharamkot Kiln Controller Community Edition
+Copyright 2026 Sunil, Dharamkot Studio
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Origin
+------
+This repository is a separate, educational edition of the private
+"Dharamkot Kiln Controller Pro" project, which runs electric kilns at a
+pottery studio in Dharamkot, Himachal Pradesh, India.
+
+A small number of files were copied from the private project after review.
+They are marked in their header with "Origin: Dharamkot Kiln Controller Pro".
+Everything else was written new for this edition. No production firmware,
+cloud server, business module, credential or private Git history is
+included.
+
+Parts of the original code and of this edition were written with the help
+of AI coding assistants (Anthropic Claude), under the direction and review
+of the maintainer.
+
+Safety
+------
+Nothing in this repository is a certified or production-ready kiln
+controller. Read SAFETY.md before connecting anything to real hardware.

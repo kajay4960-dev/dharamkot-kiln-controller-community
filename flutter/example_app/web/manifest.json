@@ -1,0 +1,35 @@
+{
+    "name": "Kiln simulator",
+    "short_name": "Kiln simulator",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#C93400",
+    "theme_color": "#C93400",
+    "description": "Kiln dashboard demo on a simulated kiln.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

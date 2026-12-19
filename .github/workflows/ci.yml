@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  flutter:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        package: [kiln_modbus, kiln_ui_kit, example_app]
+    defaults:
+      run:
+        working-directory: flutter/${{ matrix.package }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  esp32:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        example: [01_thermocouple_monitor, 02_modbus_pv_reader, 03_pid_simulation]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install platformio
+      - run: pio run
+        working-directory: esp32-examples/${{ matrix.example }}
+
+  simulation-host-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: c++ -std=c++17 -Wall -Wextra -I../src sim_test.cpp -o sim_test && ./sim_test
+        working-directory: esp32-examples/03_pid_simulation/test_native

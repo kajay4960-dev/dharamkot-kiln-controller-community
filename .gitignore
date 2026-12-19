@@ -1,0 +1,26 @@
+# Build output
+.dart_tool/
+build/
+.pio/
+*.o
+sim_test
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Never commit secrets
+.env
+.env.*
+secrets.h
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+.flutter-plugins
+.flutter-plugins-dependencies

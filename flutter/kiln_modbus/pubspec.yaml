@@ -1,0 +1,13 @@
+name: kiln_modbus
+description: Modbus RTU and TCP frame building, CRC-16 and response parsing for kiln and PID controller tools. Bytes only, no transport.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.12.0
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
